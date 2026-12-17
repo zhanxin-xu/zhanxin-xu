@@ -1,3 +1,11 @@
-![](https://github-contributor-stats.vercel.app/api?username=zhanxin-xu&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## Hi, I'm zhanxin.xu 👋
 
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:1329576606@qq.com) 
+**AI Agent Engineer · Full-Stack Developer**
+
+I build AI agents and full-stack applications, with a background in Java and smart contract development.
+
+- 🤖 Currently exploring AI Agents & LLM applications
+- 💻 Working across frontend and backend
+- ⛓️ Previously worked with Java & Smart Contracts
+
+📫 [Email](mailto:1329576606@qq.com)
