@@ -11,4 +11,4 @@ I build AI agents and full-stack applications, with a background in Java and sma
 - ⛓️ Previously worked with Java & Smart Contracts
 - 🐾 My cat handles code reviews
 
-📫 [Email](mailto:1329576606@qq.com)
+📫 [Email](mailto:xzx1329576606@gmail.com)
